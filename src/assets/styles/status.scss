@@ -1,0 +1,103 @@
+.app-container {
+    ::v-deep .el-form-item__label {
+        padding: 0 3px 0 0;
+    }
+
+    ::v-deep .el-form--inline .el-form-item {
+        margin-right: 5px;
+    }
+
+    .formbg {
+        background: #f4f8fb;
+        padding-top: 18px;
+        border-radius: 8px;
+    }
+
+    .appMiddle {
+        width: 95%;
+        flex-direction: row;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 48px;
+        margin: 30px 0 30px 0;
+
+        .box {
+            width: 15%;
+            height: 80px;
+            background: #f3f3f3;
+            margin-right: 10px;
+            border-radius: 4px;
+            display: flex;
+            padding: 20px;
+
+            div:nth-child(1) {
+                width: 40px;
+                height: 40px;
+                margin-right: 10px;
+
+                img {
+                    width: 100%;
+
+                }
+            }
+
+            span {
+                display: block;
+            }
+
+            .el-icon-question:before {
+                content: "\e7a4";
+                color: #b3b3b3;
+                cursor: pointer;
+            }
+
+            span:nth-child(1) {
+                font-size: 14px;
+                margin-bottom: 5px;
+                color: #606266;
+            }
+
+            span:nth-child(2) {
+                font-size: 24px;
+            }
+        }
+
+    }
+
+    .demo-table-expand {
+        font-size: 0;
+    }
+
+    .demo-table-expand label {
+        width: 90px;
+        color: #99a9bf;
+    }
+
+    .demo-table-expand .el-form-item {
+        margin-right: 0;
+        margin-bottom: 0;
+        width: 50%;
+    }
+    .tablelist{
+        margin-top: 20px;
+    }
+
+    // ::v-deep .el-table .el-table__cell.is-center {
+    //     border: 1px solid #eeee;
+    //     border-radius: 10px;
+    // }
+
+    // ::v-deep .el-table__body {
+    //     border-spacing: 5px;
+    // }
+
+    // ::v-deep .el-table__body td {
+    //     width: 20px;
+    //     height: 35px;
+    //     box-sizing: border-box;
+    // }
+    // .table-wrapper{
+    //     margin-left: 50px;
+    // }
+}

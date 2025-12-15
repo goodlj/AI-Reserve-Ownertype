@@ -1,0 +1,111 @@
+* {
+    word-wrap: break-word;
+}
+.el-select {
+    width: 95%;
+  }
+  ::v-deep .el-form-item--medium .el-form-item__label {
+    width: 82px !important;
+  }
+  .el-input {
+    width: 95%;
+  }
+  .header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+  ::v-deep .el-button--success {
+    background-color: #5dc5ba;
+    border-color: #5dc5ba;
+  }
+  .el-button--mini{
+    background: #1ab6a7;
+    border: 0;
+  }
+  .resetButton{
+    color: #ebecf0;
+  }
+  .resetButton:active {
+    color: #6ee9dc;
+  }
+  .searchButton:active{
+    color: #6ee9dc;
+  }
+  .el-button--success{
+    background: #faa23f;
+    border: 0;
+  }
+  .el-button--warning{
+    background: #eb5b5d;
+    border: 0;
+  }
+  .el-button--info.is-plain{
+    background: #5199ee;
+    border: 0;
+    color: #fff   ;
+  }
+.main-content{
+    width: 100%;
+    border: 1px solid #f0f2f2;
+    .content {
+        overflow: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: left;
+        align-items: center;
+        padding: 10px;
+    
+        .box {
+            width: 210px;
+            height: 98px;
+            margin-bottom: 15px;
+            margin-right: 15px;
+            display: inline-block;
+            position: relative;
+            box-sizing: border-box;
+            border-radius: 4px;
+            border: 1px solid #ebecf0;
+            color: #858c96;
+            padding: 25px;
+            line-height: 1.5;
+            font-size: 15px;
+    
+            div span {
+                display: inline-block;
+                max-width: 50%;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+    
+            div span {
+                display: inline-block;
+                max-width: 50%;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+    
+            .right-top {
+                display: inline-block;
+                position: absolute;
+                right: 15px;
+                top: 10px;
+                height: 20px;
+                cursor: pointer;
+    
+                img {
+                    height: 100%;
+                }
+            }
+        }
+    }
+    .text-a{
+        display: block;
+        color: #40c4af;
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,293 @@
+.content {
+    position: relative;
+    padding: 0 0 10px 10px;
+}
+
+::v-deep .el-tabs__content {
+    margin-top: -10px;
+}
+
+.main {
+    display: flex;
+    height: 100%;
+    overflow: hidden;
+
+    ::v-deep .el-date-editor .el-range__icon {
+        margin-top: -10px;
+    }
+
+    ::v-deep .el-date-editor .el-range-separator {
+        width: 7% !important;
+        margin-top: -10px;
+    }
+
+    .el-button--primary {
+        padding: 6px 20px 20px 20px !important;
+    }
+
+    .is-plain {
+        padding: 6px 20px 20px 20px !important;
+    }
+
+    .edit_button {
+        display: block;
+        max-height: 28px;
+        min-width: 22px;
+        font-size: 12px;
+
+        .is-plain {
+            padding: 6px 20px 20px 20px !important;
+        }
+    }
+    .editf_button {
+        display: block;
+        max-height: 28px;
+        width: 80px;
+        font-size: 12px;
+        padding: 6px 1px 10px 0 !important;
+        margin-left: 14px;
+
+        .is-plain {
+            padding: 6px 20px 20px 20px !important;
+        }
+    }
+
+    .edit_btn {
+        margin-top: 8px;
+        display: inline-block;
+        max-height: 24px;
+        min-width: 22px;
+        font-size: 12px;
+        padding: 5px 3px !important;
+    }
+    .el-dropdown {
+        vertical-align: top;
+      }
+      .el-dropdown + .el-dropdown {
+        margin-left: 15px;
+      }
+      .el-icon-arrow-down {
+        font-size: 12px;
+      }
+}
+
+.left {
+    width: 1380px;
+    display: flex;
+    height: 100%;
+}
+
+.leftBox {
+    flex-direction: column;
+    display: flex;
+    flex: 1;
+    height: 100%;
+
+    .headerBox {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 8px;
+
+        .order-number {
+            position: absolute;
+            padding: 10px 5px;
+            background: #fff;
+            border-radius: 6px;
+            color: #409eff;
+            right: 18px;
+            bottom: -46px;
+            z-index: 1000;
+        }
+
+        div {
+            display: flex;
+        }
+
+        p {
+            padding-right: 12px;
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+
+            .el-icon-edit {
+                color: #1aa7ec;
+                font-size: 13px;
+                cursor: pointer;
+            }
+        }
+    }
+
+    .map {
+        overflow: hidden;
+        width: 100%;
+        height: 800px;
+        margin: 10px 0 0 0;
+        font-family: "微软雅黑";
+    }
+
+    .amap-copyright {
+        display: none !important;
+    }
+
+    .amap-logo {
+        display: none !important;
+    }
+}
+
+.middle {
+    width: 20px;
+    height: 100%;
+    flex-shrink: 0;
+    cursor: col-resize;
+}
+
+.right {
+    width: 270px;
+}
+
+.rightBox {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    .tabBox {
+        display: flex;
+        align-items: center;
+        height: 50px;
+
+        p {
+            width: 50%;
+            line-height: 38px;
+            font-size: 14px;
+            text-align: center;
+            border-bottom: 2px solid #afdcfd;
+            cursor: pointer;
+        }
+
+        .active {
+            background-color: #1aa7ec;
+            border-color: #1aa7ec;
+            color: #fff;
+            margin: 0 !important;
+        }
+    }
+
+    .tabContent {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        overflow: hidden;
+
+        .tabSearch {
+            padding: 8px 12px;
+            display: inline-flex;
+            align-items: center;
+            font-size: 13px;
+            color: #333;
+
+            span {
+                display: inline-block;
+                width: 63px;
+            }
+
+            .el-date-picker {
+                width: 200px;
+                margin-left: -50px;
+            }
+
+            .el-date-editor.el-input {
+                width: 140px;
+            }
+
+            ::v-deep .el-input--suffix .el-input__inner {
+                height: 28px;
+            }
+
+            ::v-deep .el-input__prefix {
+                margin-top: -6px;
+            }
+
+            ::v-deep .el-input__suffix {
+                margin-top: -6px;
+            }
+
+            .el-icon-caret-bottom {
+                padding: 0 5px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+        }
+
+        .contentText {
+            height: 100%;
+            flex: 1;
+            overflow-y: auto;
+            overflow-x: hidden;
+            border-top: 1px solid #f1f2f6;
+            border-bottom: 1px solid #f1f2f6;
+
+            .itemText {
+                padding: 4px 10px 8px 10px;
+                border-bottom: 1px solid #f1f2f6;
+                width: 270px;
+                height: 100%;
+                display: inline-block;
+                .checkButton {
+                    padding: 4px 0;
+                    display: flex;
+                    align-items: center;
+                    ::v-deep .el-checkbox__inner{
+                        border-color: #afdcfd;
+                    }
+                    p {
+                        font-size: 13px;
+                        color: #000;
+                        margin-left: 10px !important;
+                        margin: 0;
+
+                    }
+                }
+                li:not(.checkButton){
+                    display: flex;
+                    p {
+                        font-size: 12px;
+                        line-height: 1.75;
+                        margin-right: 10px;
+                        color: #999;
+                        white-space: nowrap;
+                        margin: 0;
+    
+                        span {
+                            display: inline-block;
+                            margin-right: 10px;
+                            padding-left: 8px;
+                        }
+                    }
+                }
+
+
+            }
+        }
+        .footer{
+            padding: 5px 0 0 5px;
+            display: flex;
+            align-items: center;
+        }
+    }
+    .tabrtwo{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        flex: 1;
+        overflow: hidden;
+        p{
+            font-size: 12px;
+
+        }
+    }
+}
